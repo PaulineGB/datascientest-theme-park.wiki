@@ -7,13 +7,13 @@
 
 [1. Contexte](https://github.com/PaulineGB/datascientest-theme-park/wiki/Contexte)  
 [2. Objectifs](https://github.com/PaulineGB/datascientest-theme-park/wiki/Objectifs)  
-[3. Périmètre]()  
+[3. Périmètre](https://github.com/PaulineGB/datascientest-theme-park/wiki/Perimetre)  
 * Infrastructure  
 * Gestion des données  
 * Pipeline CI/CD  
 * Supervision  
 * Automatisation  
-4. Implémentation  
+[4. Implémentation](https://github.com/PaulineGB/datascientest-theme-park/wiki/Implementation)  
 * Plan
 * Code
 * Build
