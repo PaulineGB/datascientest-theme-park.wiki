@@ -22,6 +22,18 @@ Il s’agit d’un micro-service susceptible d’être intégré dans une applic
 * Consommation par les utilisateurs
 * Gestion des logs
 
+### Base de données relationnelles
+
+La base de données choisie est une base de données relationnelle mysql, elle comporte une table pour stocker les différents manèges et leurs caractéristiques. Dans un futur de l’application, nous pourrons imaginer une table supplémentaire pour gérer les crédentials des sessions users (fonctionnalité optionnelle non ajoutée au cahier des charges pour l’instant).
+
+ThemeParkRide
+--
+id INTEGER, PRIMARY KEY
+name VARCHAR
+description VARCHAR
+thrillFactor INTEGER
+vomitFactor INTEGER
+
 ## Pipeline CI/CD
 
 * Effectuer des tests automatisés et des tests d'intégration pour s'assurer que le code fonctionne correctement
