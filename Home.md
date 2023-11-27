@@ -5,7 +5,7 @@
 > **Objet** : projet fil rouge du bootcamp Devops Datascientest septembre 2023  
 > **Équipe** : [Guillaume A](https://github.com/williamAPC), [Pauline GB](https://github.com/PaulineGB), [Christophe J](https://github.com/farlow)
 
-1. Contexte
+[1. Contexte](https://github.com/PaulineGB/datascientest-theme-park/wiki/Contexte)
 2. Objectifs  
 3. Périmètre  
 * Infrastructure  
