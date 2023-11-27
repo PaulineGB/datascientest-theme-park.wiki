@@ -50,4 +50,5 @@ La base de données choisie est une base de données relationnelle mysql, elle c
 * Utiliser les variables d’environnement pour sécuriser les données sensibles et éviter la redondance de template.
 * Ces templates seront réutilisable, répétables peut importe l’environnement déployé
 
-![ci-cd](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/5116bb06-810b-48d3-928f-a1ecc71ef9c8)
+![Design sans titre(1)](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/b217d5d1-017c-48c7-9912-58143a01d023)
+
