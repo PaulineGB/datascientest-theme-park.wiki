@@ -1,6 +1,6 @@
 L'implémentation est susceptible d’évoluer suite aux analyses plus poussées à venir concernant la gestion des données en particulier.
 
-![Pipeline CICD.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/59366fc7-4e49-4324-936d-8e0604261244/826b933c-c9b0-4eb2-84c6-fd76ae288d24/Pipeline_CICD.png)
+![Pipeline_CICD](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/5f4524c2-175e-4759-853c-936b77ad5e00)
 
 ## Plan
 
@@ -14,7 +14,7 @@ Le micro-service est en Java et intègre une API REST HTTP. Il utilise Spring qu
 
 On utilisera Github pour le versionning du code.
 
-![theme_park_schema.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/59366fc7-4e49-4324-936d-8e0604261244/96e3907e-a2b0-4abc-ae21-88edde7bd26f/theme_park_schema.png)
+![theme_park_schema](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/c7bd493a-8f03-49b5-b56d-a0cc92e9ea5f)
 
 ## Build
 
@@ -38,7 +38,7 @@ Nous déploierons sur un cluster AWS EKS  avec un Load Balancer AWS et une BD AW
 
 Nous automatiserons le déploiement de l’infrastructure grâce à Cloud formation et des scripts python ou terraform.
 
-![image (2).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/59366fc7-4e49-4324-936d-8e0604261244/f63ef2fb-0a97-410c-bebf-c22bdbb7643c/image_(2).png)
+![image (2)](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/9a55bc96-0021-4f63-bbb9-0312db92dc77)
 
 ## Monitor
 
