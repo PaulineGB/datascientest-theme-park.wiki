@@ -1,4 +1,4 @@
-Pour ce projet, on partira du micro service Theme Park Ride disponible sur le [gitlab](https://gitlab.com/jhiberne/theme-park-ride-gradle).
+Pour ce projet, on partira du micro service Theme Park Ride disponible sur ce [repo gitlab](https://gitlab.com/jhiberne/theme-park-ride-gradle).
 
 Il s’agit d’un micro-service susceptible d’être intégré dans une application plus importante. Ce micro-service est écrit en java et propose une API REST sur HTTP. Le code de l’application ne sera pas modifié ou de façon minimale si nécessaire. Il s’agira donc d’appliquer la méthodologie DevOps à ce micro-service.
 
@@ -25,14 +25,14 @@ Il s’agit d’un micro-service susceptible d’être intégré dans une applic
 ## Pipeline CI/CD
 
 * Effectuer des tests automatisés et des tests d'intégration pour s'assurer que le code fonctionne correctement
-* Déployer	le code sur un environnement de production ou de test en utilisant des outils automatisé
+* Déployer le code sur un environnement de production ou de test en utilisant des outils automatisé
 * Intégrer le code source dans un environnement de développement centralisé
 * Limiter les interruptions de du déploiement/livraison continue (blue/green)
-* Collecter	les KPI afin de mesurer l'efficacité et le succès des pratiques DevOps. (Deployment Cycle Time, Deployment Frequency, Deployment Success Rate)
+* Collecter les KPI afin de mesurer l'efficacité et le succès des pratiques DevOps. (Deployment Cycle Time, Deployment Frequency, Deployment Success Rate)
 
 ## Supervision
 
-* Configurer des tableaux de bord de surveillance pour suivre des métriques clés	et configurer des alertes pour notifier les problèmes potentiels
+* Configurer des tableaux de bord de surveillance pour suivre des métriques clés et configurer des alertes pour notifier les problèmes potentiels
 * Définir les valeurs seuils et créer des alarmes pertinentes selon les métriques mesurées
 * Définir et créer des actions automatiques en réponse à ces alarmes
 * Lorsque la console fait apparaître un défaut sur un indicateur, déterminer l’origine du problème
@@ -40,8 +40,8 @@ Il s’agit d’un micro-service susceptible d’être intégré dans une applic
 
 ## Automatisation
 
-* Créer des templates déclaratifs (YAML) pour déployer l’infrastructure,	les environnements et l’application
+* Créer des templates déclaratifs (YAML) pour déployer l’infrastructure, les environnements et l’application
 * Utiliser les variables d’environnement pour sécuriser les données sensibles et éviter la redondance de template.
 * Ces templates seront réutilisable, répétables peut importe l’environnement déployé
 
-![CICDBlog.webp](https://prod-files-secure.s3.us-west-2.amazonaws.com/59366fc7-4e49-4324-936d-8e0604261244/9cabe36d-66a1-4ed3-a235-e5f6a6126e51/CICDBlog.webp)
+![ci-cd](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/5116bb06-810b-48d3-928f-a1ecc71ef9c8)
