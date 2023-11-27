@@ -1,4 +1,4 @@
-![tpr](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/20c168bb-8cb2-4bae-88c7-0d70e74f6615)
+![tpr](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/94fb24c2-9a28-4692-bfa6-07ed026cb6fa)
 
 # Bienvenue sur le wiki du projet Datascientest Theme Park Ride !
 
