@@ -1,6 +1,7 @@
-L'implémentation est susceptible d’évoluer suite aux analyses plus poussées à venir concernant la gestion des données en particulier.
+L'implémentation
 
-![Pipeline_CICD](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/5f4524c2-175e-4759-853c-936b77ad5e00)
+![Design sans titre](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/7b83dbc0-fe92-41e6-a01a-653fa7776095)
+on est susceptible d’évoluer suite aux analyses plus poussées à venir concernant la gestion des données en particulier.
 
 ## Plan
 
