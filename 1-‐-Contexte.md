@@ -1,1 +1,0 @@
-Le contexte de ce projet est un projet d’étude dans le cadre de la formation Datascientest Bootcamp Devops. Dans le but de présenter ce projet pour la validation de la formation Datascientest et la validation de la certification RNCP “Administrateur Système DevOps” RNCP36061.
