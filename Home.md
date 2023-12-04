@@ -9,11 +9,11 @@
 * Contexte
 * Objectifs
 * Périmètre
-> Infrastructure
-> Gestion des données
-> Pipeline CI/CD
-> Supervision
-> Automatisation
+> Infrastructure  
+> Gestion des données  
+> Pipeline CI/CD  
+> Supervision  
+> Automatisation  
 * Implémentation prévisionnelle
 > Plan  
 > Code  
