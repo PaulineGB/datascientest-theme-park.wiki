@@ -9,17 +9,17 @@
 * Contexte
 * Objectifs
 * Périmètre
-** Infrastructure
-** Gestion des données
-** Pipeline CI/CD
-** Supervision
-** Automatisation
+> Infrastructure
+> Gestion des données
+> Pipeline CI/CD
+> Supervision
+> Automatisation
 * Implémentation prévisionnelle
-** Plan
-** Code
-** Build
-** Test
-** Release
-** Deploy
-** Operate
-** Monitor
+> Plan
+> Code
+> Build
+> Test
+> Release
+> Deploy
+> Operate
+> Monitor
