@@ -120,7 +120,7 @@ Nous utiliserons Github Actions.
 
 Nous déploierons sur un cluster AWS EKS  avec un Load Balancer AWS et une BD AWS RDS pour assurer la scalabilité et la disponibilité de l’application.
 
-Nous automatiserons le déploiement de l’infrastructure grâce à Cloud formation et des scripts python ou terraform.
+Nous automatiserons le déploiement de l’infrastructure grâce à Terraform et des scripts python ou terraform.
 
 ![image (2)](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/9a55bc96-0021-4f63-bbb9-0312db92dc77)
 
