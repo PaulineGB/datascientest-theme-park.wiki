@@ -5,7 +5,7 @@
 > **Objet** : projet fil rouge du bootcamp Devops Datascientest septembre 2023  
 > **Équipe** : [Guillaume A](https://github.com/williamAPC), [Pauline GB](https://github.com/PaulineGB), [Christophe J](https://github.com/farlow)
 
-[## 1. Contexte et cahier des charges](https://github.com/PaulineGB/datascientest-theme-park/wiki/1-%E2%80%90-Contexte-et-cahier-des-charges)  
+[1. Contexte et cahier des charges](https://github.com/PaulineGB/datascientest-theme-park/wiki/1-%E2%80%90-Contexte-et-cahier-des-charges)  
 * Contexte
 * Objectifs
 * Périmètre
@@ -24,7 +24,7 @@
 > Operate  
 > Monitor  
 
-[## 2. Application]()  
-[## 3. Infrastructure]()  
-[## 4. CI/CD]()  
-[## 5. IAC]()
+[2. Application]()  
+[3. Infrastructure]()  
+[4. CI/CD]()  
+[5. IAC]()
