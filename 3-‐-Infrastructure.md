@@ -17,7 +17,7 @@ Les membres du user group Devops ont tous créés une personal access key pour l
 
 ## c. Infrastructure
 
-Le Load Blancer de l'infrastructure filtre le trafic sur les ports 80 et 443. Les EC2 ne sont pas accessibles depuis l'extérieur hors connexion SSH autorisées par personal access key. Les bases de données RDS ne sont pas accessibles depuis l'extérieur de l'infrastructure : seules les EC2 peuvent s'y connecter.
+Le Load Blancer de l'infrastructure filtre le trafic sur le port 443 uniquement. Les EC2 ne sont pas accessibles depuis l'extérieur hors connexion SSH autorisées par personal access key. Les bases de données RDS ne sont pas accessibles depuis l'extérieur de l'infrastructure : seules les EC2 peuvent s'y connecter.
 
 # 3. Journalisation et monitoring
 ## a. Journalisation
