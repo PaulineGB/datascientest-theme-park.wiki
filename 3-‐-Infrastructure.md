@@ -41,15 +41,16 @@ La consultation des métriques est possible dans la console AWS, en particulier 
 * RDS
 > Monitoring des indicateurs système : CPU / RAM / disque.
 * Infrastructure
-> Nombre et état des nœuds K8S.   
-> Nombre et état des pods d'infrastructures (traefik, kube-system, cloudwatch, ...)
-> Nombre et état des services IP. 
+> Nombre et état des nœuds K8S.    
+> Nombre et état des pods d'infrastructures (traefik, kube-system, cloudwatch, ...) et répartition par nœud.  
+> Nombre et état des services (clusterIP, cloudwatch-agent,...).   
 > Liste des pods par Node (affichage redondance/haute disponibilité)  
 > Base de données : Nombre de connexions simultanées  
 > Load Balancer : nombre de nœuds opérationnels
 ### Application
-> Nombre de requêtes / code retour => Données LB ou application à voir  
-> Temps de réponse HTTP  
-> Temps de réponse BD  
+> Nombre et état des pods applicatifs et répartition par nœud.  
+   
+L'application ne fourni pas de journaux ou de métriques sur les requêtes http traitées, les codes retours, temps de réponse applicatif et temps de réponse de la base de données. Il n'a donc pas été possible de mettre en place des indicateurs sur le comportement de l'application vu de l'utilisateur. Mais une évolution du code de l'application pour lui faire générer ces métriques combinée à Cloudwatch permettrait d'y pallier. 
+
 
 
