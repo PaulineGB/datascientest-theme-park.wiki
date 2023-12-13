@@ -21,6 +21,12 @@ Le Load Blancer de l'infrastructure filtre le trafic sur le port 443 uniquement.
 
 # 3. Journalisation et monitoring
 ## a. Journalisation
+Pour accéder aux journaux du cluster EKS et de ses composants, il est nécessaire d'installer cloudwatch-agent et fluent-bit sur les nodes. Les journaux sont ensuite accessibles dans la section Cloudwatch/logs dans 4 "log groups" différents :  
+> application : journaux applicatif des pods (ThemeParkRide mais aussi Cloudwatch-agent, traefik, coredns, cert-manager,....). On trouvera ici entre autres les logs applicatives de ThemeParkRide.  
+> dataplane :  journaux applicatifs du "control plane" K8S (kubelet, kube-proxy, containerd).  
+> host : journaux applicatifs des EC2 du cluster K8S.  
+> performance : journaux des requêtes Cloudwatch faites sur les EC2 du cluster K8S.  
+
 ## b. Monitoring
 ### Infrastructure
 * EKS
