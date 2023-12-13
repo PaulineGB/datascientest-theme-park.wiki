@@ -20,7 +20,7 @@ Les membres du user group Devops ont tous créés une personal access key pour l
 Le Load Blancer de l'infrastructure filtre le trafic sur le port 443 uniquement. Les EC2 ne sont pas accessibles depuis l'extérieur hors connexion SSH autorisées par personal access key. Les bases de données RDS ne sont pas accessibles depuis l'extérieur de l'infrastructure : seules les EC2 peuvent s'y connecter.
 
 # 3. Journalisation et monitoring
-Pour accéder aux journaux et aux métriques de l'infrastructure et de l'application nous avons choisi de nous appuyer sur la fonctionnalité Cloudwatch de AWS. Cette fonctionnalité est entièrement gérée par AWS et permet de centraliser et de traiter les journaux et métriques, les afficher sous forme de "dashboard" et de mettre en place des alarmes sur dépassement de seuil ou l'occurrence d’événements ou de messages spécifiques dans les journaux.  
+Pour accéder aux journaux et aux métriques de l'infrastructure et de l'application nous avons choisi de nous appuyer sur la fonctionnalité Cloudwatch de AWS. Cela nous a permis d'avoir rapidement une solution de journalisation et de monitoring opérationnelle et efficace pour un investissement quasi nul en terme de charge de travail. Cette fonctionnalité est entièrement gérée par AWS et permet de centraliser et de traiter les journaux et métriques, les afficher sous forme de "dashboard" et de mettre en place des alarmes sur dépassement de seuil ou l'occurrence d’événements ou de messages spécifiques dans les journaux.  
 Les alarmes peuvent être envoyées par mail pour alerter. Mais également déclencher des règles d'autoscaling pour provoquer une augmentation ou une diminution de capacité.   
 Pour la remontée des journaux et des métriques du cluster K8S et de ses noeuds, il est nécessaire d'installer cloudwatch-agent et fluent-bit sur les noeuds K8S.  
 ## a. Journalisation
@@ -35,16 +35,18 @@ En plus de pouvoir les consulter et faire des recherches dans ces journaux, il e
 La consultation des métriques est possible dans la console AWS, en particulier dans les sections CloudWatch/Metrics et Insights/Container Insights. Des Dashboards ont été mis en place pour faire le suivi des métriques suivantes et positionner des alarmes sur certains indicateurs :   
 ### Infrastructure
 * EKS
-> Monitoring des indicateurs système : CPU / RAM /disque.  
+> Monitoring des indicateurs système : CPU / RAM / disque / utilisation réseau.  
 * EC2
-> Monitoring des indicateurs système : CPU / RAM /disque.  
+> Monitoring des indicateurs système : CPU / RAM / disque / utilisation réseau.  
 * RDS
-> Monitoring des indicateurs système : CPU / RAM /disque.
+> Monitoring des indicateurs système : CPU / RAM / disque.
 * Infrastructure
-> Liste des Namespace, liste et état des pods, liste et état des déploiements, liste des services IP. 
+> Nombre et état des nœuds K8S.   
+> Nombre et état des pods d'infrastructures (traefik, kube-system, cloudwatch, ...)
+> Nombre et état des services IP. 
 > Liste des pods par Node (affichage redondance/haute disponibilité)  
-> BD: Nombre de connexions simultanées  
-> Load Balancer : suivi du Node Group, état du health check
+> Base de données : Nombre de connexions simultanées  
+> Load Balancer : nombre de nœuds opérationnels
 ### Application
 > Nombre de requêtes / code retour => Données LB ou application à voir  
 > Temps de réponse HTTP  
