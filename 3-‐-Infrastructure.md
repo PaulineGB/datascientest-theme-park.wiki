@@ -20,14 +20,18 @@ Les membres du user group Devops ont tous créés une personal access key pour l
 Le Load Blancer de l'infrastructure filtre le trafic sur le port 443 uniquement. Les EC2 ne sont pas accessibles depuis l'extérieur hors connexion SSH autorisées par personal access key. Les bases de données RDS ne sont pas accessibles depuis l'extérieur de l'infrastructure : seules les EC2 peuvent s'y connecter.
 
 # 3. Journalisation et monitoring
+Pour accéder aux journaux et aux métriques de l'infrastructure et de l'application nous avons choisi de nous appuyer sur la fonctionnalité Cloudwatch de AWS. Cette fonctionnalité est entièrement gérée par AWS et permet de centraliser et de traiter les journaux et métriques, les afficher sous forme de "dashboard" et de mettre en place des alarmes sur dépassement de seuil ou l'occurrence d’événements ou de messages spécifiques dans les journaux.  
+Pour la remontée des journaux et des métriques du cluster K8S et de ses noeuds, il est nécessaire d'installer cloudwatch-agent et fluent-bit sur les noeuds K8S.  
 ## a. Journalisation
-Pour accéder aux journaux du cluster EKS et de ses composants, il est nécessaire d'installer cloudwatch-agent et fluent-bit sur les noeuds K8S. Les journaux sont ensuite accessibles dans la section Cloudwatch/logs dans 4 "log groups" différents :  
+Les journaux sont accessibles dans la console AWS dans la section Cloudwatch/logs dans 4 "log groups" différents :  
 > application : journaux applicatif des pods (ThemeParkRide mais aussi Cloudwatch-agent, traefik, coredns, cert-manager,....). On trouvera ici entre autres les journaux applicatifs de l'application ThemeParkRide.  
 > dataplane :  journaux applicatifs du "control plane" K8S (kubelet, kube-proxy, containerd).  
 > host : journaux applicatifs des noeuds du cluster K8S.  
 > performance : journaux des requêtes Cloudwatch faites sur les noeuds du cluster K8S.  
+En plus de pouvoir les consulter et faire des recherches dans ces journaux, il est possible de faire des graphiques et mettre en place des alarmes sur des messages spécifiques comme un message indiquant le démarrage de l'application.
 
 ## b. Monitoring
+
 ### Infrastructure
 * EKS
 > Monitoring des indicateurs système : CPU / RAM /disque.  
