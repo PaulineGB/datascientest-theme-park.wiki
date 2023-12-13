@@ -21,6 +21,7 @@ Le Load Blancer de l'infrastructure filtre le trafic sur le port 443 uniquement.
 
 # 3. Journalisation et monitoring
 Pour accéder aux journaux et aux métriques de l'infrastructure et de l'application nous avons choisi de nous appuyer sur la fonctionnalité Cloudwatch de AWS. Cette fonctionnalité est entièrement gérée par AWS et permet de centraliser et de traiter les journaux et métriques, les afficher sous forme de "dashboard" et de mettre en place des alarmes sur dépassement de seuil ou l'occurrence d’événements ou de messages spécifiques dans les journaux.  
+Les alarmes peuvent être envoyées par mail pour alerter. Mais également déclencher des règles d'autoscaling pour provoquer une augmentation ou une diminution de capacité.   
 Pour la remontée des journaux et des métriques du cluster K8S et de ses noeuds, il est nécessaire d'installer cloudwatch-agent et fluent-bit sur les noeuds K8S.  
 ## a. Journalisation
 Les journaux sont accessibles dans la console AWS dans la section Cloudwatch/logs dans 4 "log groups" différents :  
@@ -31,7 +32,7 @@ Les journaux sont accessibles dans la console AWS dans la section Cloudwatch/log
 En plus de pouvoir les consulter et faire des recherches dans ces journaux, il est possible de faire des graphiques et mettre en place des alarmes sur des messages spécifiques comme un message indiquant le démarrage de l'application.
 
 ## b. Monitoring
-
+La consultation des métriques est possible dans la console AWS, en particulier dans les sections CloudWatch/Metrics et Insights/Container Insights. Des Dashboards ont été mis en place pour faire le suivi des métriques suivantes et positionner des alarmes sur certains indicateurs :   
 ### Infrastructure
 * EKS
 > Monitoring des indicateurs système : CPU / RAM /disque.  
