@@ -1,6 +1,6 @@
 L'infrastructure choisie pour cette application est une infrastructure AWS.
 
-# 1. Schéma d'implémentation  
+# 1. Schéma d'implémentation & budget  
 # 2. Sécurisation des flux AWS  
 
 La sécurisation de l'infrastructure AWS est effectuée à plusieurs niveaux.
