@@ -1,6 +1,17 @@
 L'infrastructure choisie pour cette application est une infrastructure AWS.
 
 # 1. Schéma d'implémentation & budget  
+## a. Implémentation  
+## b. Budget  
+
+Pour notre infrastructure sur le provider AWS, le budget prévisionnel par mois est le suivant :  
+> RDS : 15 USD  
+> EKS master/control plane : 75 USD  
+> EC2 t2micro x 2 : 12 USD  
+> Load balancer : 20 USD  
+> Cloud Watch : 5 USD
+> **TOTAL : 135 USD/mois**
+
 # 2. Sécurisation des flux AWS  
 
 La sécurisation de l'infrastructure AWS est effectuée à plusieurs niveaux.
