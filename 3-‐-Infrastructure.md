@@ -11,7 +11,7 @@ Pour cette infrastructure sur le provider AWS, le budget prévisionnel par mois 
 > Load balancer : 20 USD  
 > Cloud Watch : 5 USD  
 
-**TOTAL : 135 USD/mois**
+**TOTAL : 139 USD/mois**
 
 # 2. Sécurisation des flux AWS  
 
