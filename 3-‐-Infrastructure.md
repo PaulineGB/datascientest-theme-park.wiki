@@ -4,7 +4,7 @@ L'infrastructure choisie pour cette application est une infrastructure AWS.
 ## a. Implémentation  
 ## b. Budget  
 
-Pour notre infrastructure sur le provider AWS, le budget prévisionnel par mois est le suivant :  
+Pour cette infrastructure sur le provider AWS, le budget prévisionnel par mois est le suivant :  
 > RDS : 15 USD  
 > EKS master/control plane : 75 USD  
 > EC2 t2micro x 2 : 12 USD  
