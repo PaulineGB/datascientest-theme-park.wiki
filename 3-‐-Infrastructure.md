@@ -9,8 +9,8 @@ Pour cette infrastructure sur le provider AWS, le budget prévisionnel par mois 
 > EKS master/control plane : 75 USD  
 > EC2 t2micro x 2 : 12 USD  
 > Load balancer : 20 USD  
-> Cloud Watch : 5 USD
-> **TOTAL : 135 USD/mois**
+> Cloud Watch : 5 USD  
+**TOTAL : 135 USD/mois**
 
 # 2. Sécurisation des flux AWS  
 
