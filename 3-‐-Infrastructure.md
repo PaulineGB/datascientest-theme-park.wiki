@@ -2,6 +2,9 @@ L'infrastructure choisie pour cette application est une infrastructure AWS.
 
 # 1. Schéma d'implémentation & budget  
 ## a. Implémentation  
+
+![image (2)](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/9a55bc96-0021-4f63-bbb9-0312db92dc77)
+
 ## b. Budget  
 
 Pour cette infrastructure sur le provider AWS, le budget prévisionnel par mois est le suivant :  
