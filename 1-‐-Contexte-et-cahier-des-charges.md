@@ -82,8 +82,6 @@ La base de données choisie est une base de données relationnelle mysql, elle c
 
 # Implémentation
 
-L'implémentation est susceptible d’évoluer suite aux analyses plus poussées à venir concernant la gestion des données en particulier.
-
 ![cucd-pipeline](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/61f8ff08-b37f-4139-8bcb-8b1b0581bded)
 
 ## Plan
