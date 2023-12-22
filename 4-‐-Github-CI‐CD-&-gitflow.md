@@ -1,7 +1,7 @@
 # Gitflow  
 
 Le gitflow mis en place utilise une branche `main` comme branche principale et une branche `dev` comme branche secondaire.
-Les nouvelles features ou les fix sont effectués sur des branches individuelles tirées depuis la branche `dev` et font l'objet d'une pull request sur la branche `dev` lorsque le travail est terminé. Une fois par semaine environ, une pull request est effectuée de la branche `dev` vers la branche `main`. Ce merge est protégé et soumis aux reviews de tous les contributeurs du projet.  
+Les nouvelles features ou les fix sont effectués sur des branches individuelles tirées depuis la branche `dev` et font l'objet d'une pull request sur la branche `dev` lorsque le travail est terminé. Une fois par semaine environ, une pull request est effectuée de la branche `dev` vers la branche `main`. Ce merge est protégé et soumis aux reviews de tous les contributeurs du projet. Tant que les reviewers n'ont pas approuvé la pull request, celle-ci ne peut pas être mergée.  
 
 ![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/7380c55a-72e5-494d-a855-18ea1bf6d134)
 
