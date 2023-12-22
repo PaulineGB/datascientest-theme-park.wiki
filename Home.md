@@ -26,5 +26,5 @@
 
 [2. Application](https://github.com/PaulineGB/datascientest-theme-park/wiki/2-%E2%80%90-Application)  
 [3. Infrastructure](https://github.com/PaulineGB/datascientest-theme-park/wiki/3-%E2%80%90-Infrastructure)  
-[4. CI/CD & gitflows](https://github.com/PaulineGB/datascientest-theme-park/wiki/4-%E2%80%90-Github-CI%E2%80%90CD-&-gitflows)  
+[4. CI/CD & gitflow](https://github.com/PaulineGB/datascientest-theme-park/wiki/4-%E2%80%90-Github-CI%E2%80%90CD-&-gitflow)  
 [5. IAC](https://github.com/PaulineGB/datascientest-theme-park/wiki/5-%E2%80%90-IAC)
