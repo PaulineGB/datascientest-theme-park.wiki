@@ -30,8 +30,8 @@ Le workflow `build-test` nous permet de lancer une base de données de test afin
 
 ## d. Build, deploy on dev  
 
-Le workflow `build-deploy-dev`est déclanché lorsqu'un merge se fait sur la branche `dev`. Il build et teste l'application. Le résultat de ce job est stocké dans un artifact github. Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Enfin, le workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure AWS dans l'environnement de dev et sur l'url de dev grâce au workflow reusable `reusable-deploy`.
+Le workflow `build-deploy-dev`est déclenché lorsqu'un merge se fait sur la branche `dev`. Il build et teste l'application. Le résultat de ce job est stocké dans un artifact github. Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Enfin, le workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure AWS dans l'environnement de dev et sur l'url de dev grâce au workflow reusable `reusable-deploy`.
 
 ## e. Build, deploy on prod  
 
-Le workflow `build-deploy-prdo` est déclnché lorsqu'un merge est fait sur la branche `main`. Il build et teste l'application. Le résultat de ce job est stocké dans un artifact github.  Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Elle workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure AWS dans l'environnement de prod et sur l'url de prod.
+Le workflow `build-deploy-prdo` est déclenché lorsqu'un merge est fait sur la branche `main`. Il build et teste l'application. Le résultat de ce job est stocké dans un artifact github.  Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Elle workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure AWS dans l'environnement de prod et sur l'url de prod.
