@@ -5,6 +5,14 @@ L'infrastructure choisie pour cette application est une infrastructure AWS.
 
 ![image (2)](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/9a55bc96-0021-4f63-bbb9-0312db92dc77)
 
+L'infrastructure est déployée entièrement dans le cloud AWS. Elle est composée des éléments suivants :  
+- Répartition de charge : assurée par un Network Load Balancer qui réparti le trafic entrant sur le port 443 vers les pods traefik dans le cluster EKS.  
+- Cluster EKS : cluster kubernetes avec des noeuds répartis dans deux AZ et des mécanismes de montée en charge automatique pour assurer la disponibilité et l’adaptation au trafic.  Ce cluster contient en particuliers les pod suivants :  
+> traefik : gestion de l'ingress vers les pods applicatifs, gestion du SSL.  
+> cert-manager : pour la gestion des certificats SSL.  
+> cloudwatch : pour la remontée de journaux et métriques vers AWS.  
+> les pods de l'application.  
+
 ## b. Budget  
 
 Pour cette infrastructure sur le provider AWS, le budget prévisionnel par mois est le suivant :  
