@@ -1,2 +1,0 @@
-# Gitflows
-# CI/CD
