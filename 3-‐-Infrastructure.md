@@ -16,6 +16,8 @@ Elle est composée des éléments suivants :
 > les pods de l'application.  
 - Base de données RDS 
 
+La haute disponibilité du service est principalement assurée par l'utilisation de service managés AWS qui fournissent un haut niveau de disponibilité et par la redondance des noeuds et des pods kubernetes sur 2 AZ. Pour des raisons de coûts la base de données n'est pas répliquées sur deux AZ mais cela reste possible pour améliorer encore un peu plus la tolérance à la panne du service.
+
 ## b. Budget  
 
 Pour cette infrastructure sur le provider AWS, le budget prévisionnel par mois est le suivant :  
