@@ -12,6 +12,7 @@ L'infrastructure est déployée entièrement dans le cloud AWS. Elle est compos�
 > cert-manager : pour la gestion des certificats SSL.  
 > cloudwatch : pour la remontée de journaux et métriques vers AWS.  
 > les pods de l'application.  
+- Base de données RDS 
 
 ## b. Budget  
 
