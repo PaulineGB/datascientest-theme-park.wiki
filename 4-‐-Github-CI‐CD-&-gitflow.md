@@ -5,7 +5,9 @@ Les nouvelles features ou les fix sont effectués sur des branches individuelles
 
 ![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/7380c55a-72e5-494d-a855-18ea1bf6d134)
 
-Les branches `main` et `dev` sont protégées contre les suppressions accidentelles. Les branches de travail sont supprimées automatiquement une fois le merge effectué dans `dev`.
+Les branches `main` et `dev` sont protégées contre les suppressions accidentelles.  
+  
+Les branches de travail sont supprimées automatiquement une fois le merge effectué dans `dev`.
   
 La branche `dev` pointe vers l'environnement de dev ou de préprod tandis que la branche `main` pointe vers l'environnement de production.
 
@@ -32,4 +34,4 @@ Le workflow `build-deploy-dev`est déclanché lorsqu'un merge se fait sur la bra
 
 ## e. Build, deploy on prod  
 
-Le workflow `build-deploy-prdo` est déclnché lorsqu'un merge est fait sur la branche `main`. Il build et teste l'application. Le résultat de ce job est ensuite stocké dans un artifact github.  Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Ele workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure aws dans l'environnement de prod et sur l'url de prod.
+Le workflow `build-deploy-prdo` est déclnché lorsqu'un merge est fait sur la branche `main`. Il build et teste l'application. Le résultat de ce job est ensuite stocké dans un artifact github.  Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Elle workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure aws dans l'environnement de prod et sur l'url de prod.
