@@ -29,4 +29,11 @@ Les manèges `Rollercoaster`, `Log flume` et `TeaCups` sont donc créés et visi
 
 # Tests intégrés  
 
-L'application intègre quatre tests afin de vérifier le bon fonctionnement des différentes routes de l'API. Les tests sont lancés au build de l'application grace à la commande `./gradlew test` et sont écrits dans le fichier `test/java/com/exemple/ThemeParkRideGradleApplicationTests.java`.
+L'application intègre quatre tests afin de vérifier le bon fonctionnement des différentes routes de l'API. Les tests sont lancés au build de l'application grâce à la commande `./gradlew test` et sont écrits dans le fichier `test/java/com/exemple/ThemeParkRideGradleApplicationTests.java`. Ils nécessitent que la base de données soit créee et que la table soit peuplée des données de départ fournies par le code de l'application.  
+
+* Le test appelé par la fonction `getsAllRides()` effectue un `GET` sur la route `/ride` et attend un code de retour 200 (Ok) pour être réussi.  
+* Le test appelé par la fonction `getsSingleRide()` effectue un `GET` sur la route `/ride/1` et attend un code de retour 200 indiquant qu'un manège avec l'id 1 est bien enregistré en base de données.  
+* Le test appelé par la fonction `returnsNotFoundForInvalidSingleRide()` effectue un `GET` sur la route `/ride/4` et attend un code de retour 404 indiquant que la ressource n'est pas trouvée, ce qui signifie qu'aucun manège avec l'id 4 n'est entré en base.  
+* Enfin, le test appelé par la fonction `addsNewRide()` effectue un `POST` sur la route `/ride` et attend un code de retour 200 indiquant que l'insertion en base d'un nouveau manège (avec les données fournies par le test) a bien été réalisée.  
+
+Les tests doivent être lancés et doivent être réussi à chaque build de l'application. C'est-à-dire à chaque merge sur `dev` et sur `main`.
