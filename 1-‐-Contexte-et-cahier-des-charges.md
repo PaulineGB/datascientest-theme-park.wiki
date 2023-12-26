@@ -96,7 +96,7 @@ Le micro-service est en Java et intègre une API REST HTTP. Il utilise Spring qu
 
 On utilisera Github pour le versionning du code.
 
-![theme_park_schema](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/c7bd493a-8f03-49b5-b56d-a0cc92e9ea5f)
+![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/5b490940-2982-4353-b4f9-83bd202888a6)
 
 ## Build
 
