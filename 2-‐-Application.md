@@ -21,12 +21,12 @@ Les interactions avec la base de données concernent donc majorairement des `GET
 
 À son lancement, l'application créer une table dans la base de données si celle-ci n'est pas créée. Ce fonctionnement est visible dans les workflows et dans le fichier `application.yml`. Si la table n'est pas créée, le fichier `ThemeParkRideGradleApplication.java` est alors chargé pour peupler la table avec trois items.
 
-![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/b43cc6b6-acde-4707-9fb9-0d671139076c)
+![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/2b4f7b73-47cc-4a4f-9a78-24d1c64a60ee)
 
 Les manèges `Rollercoaster`, `Log flume` et `TeaCups` sont donc créés et visibles lorsqu'on appelle la route `/ride` en `GET`.  
 
-![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/fcae0f1f-4db7-413c-8151-fae04a2a6447)
+![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/ec6aff02-d05f-47c0-b5b2-b23380887205)
 
 # Tests intégrés  
 
-L'application intègre quatre tests afin de vérifier le bon fonctionnement des différentes routes de l'API.
+L'application intègre quatre tests afin de vérifier le bon fonctionnement des différentes routes de l'API. Les tests sont lancés au build de l'application grace à la commande `./gradlew test` et sont écrits dans le fichier `test/java/com/exemple/ThemeParkRideGradleApplicationTests.java`.
