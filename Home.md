@@ -15,6 +15,8 @@ Ce projet consiste à rassembler les aspects pratiques du métier de DevOps et d
 
 --------  
 
+## Sommaire
+
 [1. Contexte et cahier des charges](https://github.com/PaulineGB/datascientest-theme-park/wiki/1-%E2%80%90-Contexte-et-cahier-des-charges)  
 [2. Application](https://github.com/PaulineGB/datascientest-theme-park/wiki/2-%E2%80%90-Application)  
 [3. Infrastructure](https://github.com/PaulineGB/datascientest-theme-park/wiki/3-%E2%80%90-Infrastructure)  
