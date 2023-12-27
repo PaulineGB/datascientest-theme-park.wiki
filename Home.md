@@ -2,8 +2,8 @@
 
 # Bienvenue sur le wiki du projet Datascientest Theme Park Ride !
 
-> **Objet** : projet fil rouge du bootcamp Devops Datascientest septembre 2023  
-> **Équipe** : [Guillaume A](https://github.com/williamAPC), [Pauline GB](https://github.com/PaulineGB), [Christophe J](https://github.com/farlow)
+**Objet** : projet fil rouge du bootcamp Devops Datascientest septembre 2023  
+**Équipe** : [Guillaume A](https://github.com/williamAPC), [Pauline GB](https://github.com/PaulineGB), [Christophe J](https://github.com/farlow)
 
 --------   
 
