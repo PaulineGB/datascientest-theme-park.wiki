@@ -6,11 +6,6 @@
 > **Équipe** : [Guillaume A](https://github.com/williamAPC), [Pauline GB](https://github.com/PaulineGB), [Christophe J](https://github.com/farlow)
 
 [1. Contexte et cahier des charges](https://github.com/PaulineGB/datascientest-theme-park/wiki/1-%E2%80%90-Contexte-et-cahier-des-charges)  
-* Contexte
-* Objectifs
-* Périmètre
-* Implémentation prévisionnelle 
-
 [2. Application](https://github.com/PaulineGB/datascientest-theme-park/wiki/2-%E2%80%90-Application)  
 [3. Infrastructure](https://github.com/PaulineGB/datascientest-theme-park/wiki/3-%E2%80%90-Infrastructure)  
 [4. CI/CD & gitflow](https://github.com/PaulineGB/datascientest-theme-park/wiki/4-%E2%80%90-Github-CI%E2%80%90CD-&-gitflow)  
