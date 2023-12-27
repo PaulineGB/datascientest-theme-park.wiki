@@ -9,20 +9,7 @@
 * Contexte
 * Objectifs
 * Périmètre
-> Infrastructure  
-> Gestion des données  
-> Pipeline CI/CD  
-> Supervision  
-> Automatisation  
-* Implémentation prévisionnelle
-> Plan  
-> Code  
-> Build  
-> Test  
-> Release  
-> Deploy  
-> Operate  
-> Monitor  
+* Implémentation prévisionnelle 
 
 [2. Application](https://github.com/PaulineGB/datascientest-theme-park/wiki/2-%E2%80%90-Application)  
 [3. Infrastructure](https://github.com/PaulineGB/datascientest-theme-park/wiki/3-%E2%80%90-Infrastructure)  
