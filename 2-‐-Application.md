@@ -19,7 +19,7 @@ Les interactions avec la base de données concernent donc majorairement des `GET
 
 ## b. Format des données et données de départ  
 
-À son lancement, l'application crée une table dans la base de données si celle-ci n'est pas créée. Ce fonctionnement est visible dans les workflows et dans le fichier `application.yml`. Si la table n'est pas créée, le fichier `ThemeParkRideGradleApplication.java` est alors chargé pour peupler la table avec trois items.
+À son lancement, l'application crée une table dans la base de données si celle-ci n'est pas créée. Ce fonctionnement est visible dans les workflows et dans le fichier `application.yml`. A chaque démarrage de l'application, le fichier `ThemeParkRideGradleApplication.java` est chargé pour peupler la table avec trois items.
 
 ![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/2b4f7b73-47cc-4a4f-9a78-24d1c64a60ee)
 
@@ -29,7 +29,7 @@ Les manèges `Rollercoaster`, `Log flume` et `TeaCups` sont donc créés et visi
 
 # Tests intégrés  
 
-L'application intègre quatre tests afin de vérifier le bon fonctionnement des différentes routes de l'API. Les tests sont lancés au build de l'application grâce à la commande `./gradlew test` et sont écrits dans le fichier `test/java/com/exemple/ThemeParkRideGradleApplicationTests.java`. Ils nécessitent que la base de données soit créee et que la table soit peuplée des données de départ fournies par le code de l'application.  
+L'application intègre quatre tests afin de vérifier le bon fonctionnement des différentes routes de l'API. Les tests sont lancés au build de l'application grâce à la commande `./gradlew test` et sont écrits dans le fichier `test/java/com/exemple/ThemeParkRideGradleApplicationTests.java`. Ils nécessitent que la base de données soit créée et que la table soit peuplée des données de départ fournies par le code de l'application.  
 
 * Le test appelé par la fonction `getsAllRides()` effectue un `GET` sur la route `/ride` et attend un code de retour 200 (Ok) pour être réussi.  
 * Le test appelé par la fonction `getsSingleRide()` effectue un `GET` sur la route `/ride/1` et attend un code de retour 200 indiquant qu'un manège avec l'id 1 est bien enregistré en base de données.  
