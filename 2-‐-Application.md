@@ -19,7 +19,7 @@ Les interactions avec la base de données concernent donc majorairement des `GET
 
 ## b. Format des données et données de départ  
 
-À son lancement, l'application créer une table dans la base de données si celle-ci n'est pas créée. Ce fonctionnement est visible dans les workflows et dans le fichier `application.yml`. Si la table n'est pas créée, le fichier `ThemeParkRideGradleApplication.java` est alors chargé pour peupler la table avec trois items.
+À son lancement, l'application crée une table dans la base de données si celle-ci n'est pas créée. Ce fonctionnement est visible dans les workflows et dans le fichier `application.yml`. Si la table n'est pas créée, le fichier `ThemeParkRideGradleApplication.java` est alors chargé pour peupler la table avec trois items.
 
 ![image](https://github.com/PaulineGB/datascientest-theme-park/assets/78656191/2b4f7b73-47cc-4a4f-9a78-24d1c64a60ee)
 
