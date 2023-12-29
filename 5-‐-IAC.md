@@ -1,13 +1,13 @@
 # Sauvegarde de l'état de l'infrastructure sur AWS
 
-Nous avons choisi de sauvegarder l'état de notre infrastructure dans un bucket S3 d'AWS. Ce choix nous permet d'avoir un état commun pour l'ensemble du projet. Nous ne pouvions avoir pour chacun des membres de l'équipe un état local visible que par lui après une modification sur un des fichier Terraform.  
+Nous avons choisi de sauvegarder l'état de notre infrastructure dans un bucket S3 d'AWS. Ce choix nous permet d'avoir un état commun pour chaque membre de l'équipe projet. Ce choix nous offre la possibilité de connaitre à tout instant l'état de déploiement de l'infrastructure.
 
-Nous avons choisi de créer le S3 bucket via la console plutôt que via Terraform, qui nous obligeait de toute manière à le faire avant le premier déploiement de l'infrastructure.  
-Au début de notre projet, pour des raisons de coûts, nous avions opté pour une seule et même architecture pour les environnements de dev-test et de prod.
+Avant le premier déploiement de l'infrastructure, Nous avons créer un S3 bucket via la console AWS en choisissant d'activer le versioning et de mettre un verrou en écriture sur le fichier .tfstate grâce à la création d'une base de données DynamoDB.
+
 
 # Déploiement de l'infrastruture
 
-Les différents fichiers Terraform sont organisés en trois blocs fonctionnels:  EKS, réseau, RDS. Leurs 3 dossiers respectifs se situent dans le dossier `.terraform-iac` à la racine du projet.
+Les différents fichiers Terraform sont organisés en trois blocs fonctionnels:  EKS, réseau, RDS. Leur 3 dossier respectif se situe dans le dossier `.terraform-iac` à la racine du projet.
 
 ##  Module ou dossier eks
 
