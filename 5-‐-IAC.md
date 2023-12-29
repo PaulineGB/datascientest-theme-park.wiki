@@ -2,7 +2,7 @@
 
 Nous avons choisi de sauvegarder l'état de notre infrastructure dans un bucket S3 d'AWS. Ce choix nous permet d'avoir un état commun pour chaque membre de l'équipe projet. Ce choix nous offre la possibilité de connaitre à tout instant l'état de déploiement de l'infrastructure.
 
-Avant le premier déploiement de l'infrastructure, nous avons créé un S3 bucket via la console AWS en choisissant d'activer le versioning et de mettre un verrou en écriture sur le fichier `.tfstate` grâce à la création d'une base de données DynamoDB. La base de données DynamoDB incrémente et sécurise les écritures sur ce fichier.
+Avant le premier déploiement de l'infrastructure, nous avons créé un S3 bucket via la console AWS en choisissant d'activer le versioning et de mettre un verrou en écriture sur le fichier `.tfstate` grâce à la création d'une base de données DynamoDB. La base de données DynamoDB incrémente et sécurise les écritures sur ce fichier.  
 
 # Déploiement de l'infrastruture
 
