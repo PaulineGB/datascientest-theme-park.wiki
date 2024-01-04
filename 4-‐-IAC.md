@@ -6,7 +6,7 @@ Avant le premier déploiement de l'infrastructure, nous avons créé un S3 bucke
 
 # Déploiement de l'infrastruture
 
-Les différents fichiers Terraform sont organisés en trois blocs fonctionnels:  EKS, réseau, RDS. Leur 3 dossier respectif se situe dans le dossier `.terraform-iac` à la racine du projet.
+Les différents fichiers Terraform sont organisés en trois blocs fonctionnels:  EKS, réseau, RDS. Les trois dossiers respectifs se situent dans le dossier `.terraform-iac` à la racine du projet.
 
 ##  Module ou dossier eks
 
