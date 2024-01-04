@@ -34,4 +34,4 @@ Le workflow `build-deploy-dev`est déclenché lorsqu'un merge se fait sur la bra
 
 ## e. Build, deploy on prod  
 
-Le workflow `build-deploy-prdo` est déclenché lorsqu'un merge est fait sur la branche `main`. Il build et teste l'application. Le résultat de ce job est stocké dans un artifact github.  Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Elle workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure AWS dans l'environnement de prod et sur l'url de prod.
+Le workflow `build-deploy-prod` est déclenché lorsqu'un merge est fait sur la branche `main`. Il build et teste l'application. Le résultat de ce job est stocké dans un artifact github.  Le workflow appelle ensuite le `reusable-docker-build-push` afin de pousser l'image docker sur Dockerhub. Elle workflow appelle le `reusable-deploy` afin de déployer l'image sur l'infrastructure AWS dans l'environnement de prod et sur l'url de prod.
